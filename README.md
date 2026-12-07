@@ -15,3 +15,7 @@ mkdir -p ~/.claude/skills && ln -s "$PWD" ~/.claude/skills/cadquery
 ```
 
 Then start a new Claude Code session.
+
+## License
+
+[MIT](LICENSE)
